@@ -34,9 +34,9 @@
         "icon": "fa-solid fa-paw"
       },
       {
-        "name": "扣子空间",
-        "url": "https://space.coze.cn/",
-        "icon": "fa-solid fa-shuttle-space"
+        "name": "Google Antigravity",
+        "url": "https://antigravity.google",
+        "icon": "fa-solid fa-rocket"
       },
       {
         "name": "通义千问",
@@ -169,13 +169,13 @@
         "icon": "fa-brands fa-x-twitter"
       },
       {
-        "name": "pce计算",
-        "url": "https://ascvdpce.186404.xyz/",
-        "icon": "fa-solid fa-heart-pulse"
+        "name": "instabox",
+        "url": "https://instabox.sh/",
+        "icon": "fa-solid fa-box"
       },
       {
-        "name": "letta-code",
-        "url": "https://docs.letta.com/",
+        "name": "agnes-ai",
+        "url": "https://agnes-ai.com/",
         "icon": "fa-solid fa-code"
       },
       {
@@ -184,9 +184,9 @@
         "icon": "fa-solid fa-v"
       },
       {
-        "name": "cto.new",
-        "url": "https://cto.new/",
-        "icon": "fa-solid fa-v"
+        "name": "Duck.ai",
+        "url": "https://duck.ai/",
+        "icon": "fa-solid fa-dove"
       },
       {
         "name": "deepseek",
@@ -224,14 +224,19 @@
         "icon": "fa-solid fa-code"
       },
       {
-        "name": "codebuff",
-        "url": "https://www.codebuff.com/",
+        "name": "freebuff",
+        "url": "https://freebuff.com/",
         "icon": "fa-solid fa-robot"
       },
       {
         "name": "ampcode",
         "url": "https://ampcode.com/",
         "icon": "fa-solid fa-code"
+      },
+      {
+        "name": "DeepAI",
+        "url": "https://deepai.org/",
+        "icon": "fa-solid fa-brain"
       },
       {
         "name": "硅基流动",
@@ -277,12 +282,12 @@
   },
   {
     "id": "social",
-    "title": "社交媒体",
+    "title": "托管社交",
     "links": [
       {
-        "name": "Facebook",
-        "url": "https://www.facebook.com",
-        "icon": "fa-brands fa-facebook"
+        "name": "wasmer边缘计算",
+        "url": "https://wasmer.io/",
+        "icon": "fa-regular fa-cloud"
       },
       {
         "name": "F-Droid",
@@ -310,9 +315,9 @@
         "icon": "fa-solid fa-d"
       },
       {
-        "name": "railway",
-        "url": "https://railway.com/",
-        "icon": "fa-solid fa-archway"
+        "name": "surge",
+        "url": "https://surge.sh/",
+        "icon": "fa-brands fa-css"
       },
       {
         "name": "vercel",
@@ -323,6 +328,16 @@
         "name": "netlify",
         "url": "https://www.netlify.com/",
         "icon": "fa-brands fa-n"
+      },
+      {
+        "name": "railway",
+        "url": "https://railway.com/",
+        "icon": "fa-solid fa-train"
+      },
+      {
+        "name": "cloudzyro",
+        "url": "https://cloudzyro.com/",
+        "icon": "fa-solid fa-cloud"
       },
       {
         "name": "savefrom",
@@ -401,8 +416,8 @@
         "icon": "fa-solid fa-location-dot"
       },
       {
-        "name": "短链",
-        "url": "https://d.186404.xyz/",
+        "name": "privatebin在线粘贴板",
+        "url": "https://privatebin.net/",
         "icon": "fa-solid fa-link"
       },
       {
@@ -436,14 +451,14 @@
         "icon": "fa-solid fa-book"
       },
       {
-        "name": "临时邮箱",
-        "url": "https://email.ml/",
+        "name": "SenseNova Studio信息图",
+        "url": "https://unify.light-ai.top/",
         "icon": "fa-solid fa-envelope"
       },
       {
-        "name": "A姐",
-        "url": "https://www.ahhhhfs.com/",
-        "icon": "fa-solid fa-blog"
+        "name": "vercel-drop",
+        "url": "https://vercel.com/drop",
+        "icon": "fa-solid fa-droplet"
       },
       {
         "name": "IP查询",
@@ -541,9 +556,9 @@
         "icon": "fa-solid fa-envelopes-bulk"
       },
       {
-        "name": "github文件加速",
-        "url": "https://gb.w404.nyc.mn/",
-        "icon": "fa-brands fa-github"
+        "name": "objectremover去水印",
+        "url": "https://www.objectremover.com/",
+        "icon": "fa-solid fa-object-group"
       },
       {
         "name": "hostryDNS域名托管",
@@ -591,8 +606,8 @@
         "icon": "fa-solid fa-file-pdf"
       },
       {
-        "name": "free-proxy",
-        "url": "http://free-proxy.cz/en/",
+        "name": "supabase免费数据库",
+        "url": "https://supabase.com/",
         "icon": "fa-brands fa-internet-explorer"
       },
       {
@@ -616,8 +631,8 @@
         "icon": "fa-solid fa-server"
       },
       {
-        "name": "hostuno",
-        "url": "https://www.hostuno.com/",
+        "name": "colocrossing云服务vps",
+        "url": "https://www.colocrossing.com/",
         "icon": "fa-solid fa-server"
       },
       {
@@ -761,8 +776,8 @@
         "icon": "fa-solid fa-copy"
       },
       {
-        "name": "claw容器",
-        "url": "https://claw.cloud/",
+        "name": "KataBump免费域名",
+        "url": "https://katabump.com/",
         "icon": "fa-solid fa-cloud"
       },
       {
@@ -826,14 +841,49 @@
         "icon": "fa-solid fa-globe"
       },
       {
+        "name": "devs.surf 免费域名",
+        "url": "https://devs.surf/",
+        "icon": "fa-solid fa-water"
+      },
+      {
+        "name": "yunamo  免费域名",
+        "url": "https://yunamo.com/",
+        "icon": "fa-solid fa-earth-asia"
+      },
+      {
+        "name": "devs.li 免费域名",
+        "url": "https://devs.li/",
+        "icon": "fa-solid fa-code"
+      },
+      {
+        "name": "freedns免费域名",
+        "url": "https://freedns.my/",
+        "icon": "fa-solid fa-network-wired"
+      },
+      {
+        "name": "Zerexa Domains 免费域名",
+        "url": "https://nic.fj.kg/",
+        "icon": "fa-solid fa-globe"
+      },
+      {
         "name": "PinMe",
         "url": "https://pinme.eth.limo/",
         "icon": "fa-solid fa-thumbtack"
       },
       {
+        "name": "sms24免费接码",
+        "url": "https://sms24.me/",
+        "icon": "fa-solid fa-comment-sms"
+      },
+      {
         "name": "Openverse",
         "url": "https://openverse.org/",
         "icon": "fa-brands fa-creative-commons"
+      },
+      {
+        "name": "黑客书架",
+        "url": "https://hackerbooks.qiaomu.ai/",
+        "icon": "fa-solid fa-book-bookmark"
       }
     ]
   },
@@ -964,8 +1014,8 @@
         "icon": "fa-brands fa-qq"
       },
       {
-        "name": "Cloudflare临时邮件",
-        "url": "https://em.bjedu.tech/",
+        "name": "tuta 邮箱",
+        "url": "https://tuta.com/",
         "icon": "fa-solid fa-at"
       },
       {
